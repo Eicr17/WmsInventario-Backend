@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WmsInventarioApi/WmsInventarioApi.csproj" />
+  <Project Path="WmsInventarioCore/WmsInventarioCore.csproj" />
+</Solution>
